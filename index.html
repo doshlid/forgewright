@@ -50,71 +50,146 @@
   <section id="screens">
     <div class="wrap">
       <h2>Как это выглядит</h2>
-      <div class="shots" id="shots">
-        <figure><a class="zoom" href="#shot-forge" aria-label="Увеличить: Кузница"><img src="img/forge.jpg" width="540" height="960" alt="Кузница третьего уровня: горн, наковальня, сундук с изделиями"></a><figcaption>Кузница</figcaption></figure>
-        <figure><a class="zoom" href="#shot-temper" aria-label="Увеличить: Отпуск по цветам"><img src="img/temper.jpg" width="540" height="960" loading="lazy" alt="Отпуск клинка: цвета побежалости от соломенного до синего"></a><figcaption>Отпуск по цветам</figcaption></figure>
-        <figure><a class="zoom" href="#shot-sharpen" aria-label="Увеличить: Заточка на круге"><img src="img/sharpen.jpg" width="540" height="960" loading="lazy" alt="Заточка на мокром круге, веер искр"></a><figcaption>Заточка на круге</figcaption></figure>
-        <figure><a class="zoom" href="#shot-sword3d" aria-label="Увеличить: Меч в 3D"><img src="img/sword3d.jpg" width="540" height="960" loading="lazy" alt="Готовый меч в 3D-осмотре"></a><figcaption>Меч в 3D</figcaption></figure>
-        <figure><a class="zoom" href="#shot-cuirass3d" aria-label="Увеличить: Кираса в 3D"><img src="img/cuirass3d.jpg" width="540" height="960" loading="lazy" alt="Кираса в 3D-осмотре"></a><figcaption>Кираса в 3D</figcaption></figure>
-        <figure><a class="zoom" href="#shot-shop" aria-label="Увеличить: Лавка"><img src="img/shop.jpg" width="540" height="960" loading="lazy" alt="Лавка оружейника: детали меча с ценами"></a><figcaption>Лавка</figcaption></figure>
-        <figure><a class="zoom" href="#shot-village" aria-label="Увеличить: Деревня вечером"><img src="img/village.jpg" width="540" height="960" loading="lazy" alt="Площадь деревни мастеров вечером"></a><figcaption>Деревня вечером</figcaption></figure>
-        <figure><a class="zoom" href="#shot-arena" aria-label="Увеличить: Бой теней"><img src="img/arena.jpg" width="540" height="960" loading="lazy" alt="Бой теней на арене: два силуэта за ширмой"></a><figcaption>Бой теней</figcaption></figure>
+      <h3 class="sub3" id="clips">Игра в движении</h3>
+      <p class="muted">Шесть коротких роликов прямо из игры: нажми, чтобы включить звук и картинку. Интерфейс в роликах русский.</p>
+      <div class="car vid" data-car>
+        <div class="car-track" tabindex="0" role="region" aria-label="Ролики из игры">
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="video/clips/sword.webp" aria-label="Ковка меча"><source src="video/clips/sword.mp4" type="video/mp4"></video><figcaption><b>Ковка меча</b>Мехи, удары по чертежу, закалка, отпуск по цветам, заточка.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="video/clips/cuirass.webp" aria-label="Ковка кирасы"><source src="video/clips/cuirass.mp4" type="video/mp4"></video><figcaption><b>Ковка кирасы</b>Купол на пне: глубина светом, большой и малый молот.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="video/clips/boots.webp" aria-label="Кожа: ботинки"><source src="video/clips/boots.mp4" type="video/mp4"></video><figcaption><b>Кожа: ботинки</b>Раскрой по шкуре, пробивка, седельный шов, сборка на колодке.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="video/clips/belt.webp" aria-label="Кожа: ремень"><source src="video/clips/belt.mp4" type="video/mp4"></video><figcaption><b>Кожа: ремень</b>Раскрой, шов, торцы и пряжка. Ремень даёт место в рюкзаке.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="video/clips/mine.webp" aria-label="Шахта"><source src="video/clips/mine.mp4" type="video/mp4"></video><figcaption><b>Шахта</b>Фонарь, масло и звери-стражи: бой «до сдачи».</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="video/clips/arena.webp" aria-label="Бой теней"><source src="video/clips/arena.mp4" type="video/mp4"></video><figcaption><b>Бой теней</b>Силуэты за ширмой, блестит только металл. Кожаные штаны с накладками.</figcaption></figure>
+        </div>
+        <button class="car-btn car-prev" type="button" aria-label="Назад" hidden>‹</button>
+        <button class="car-btn car-next" type="button" aria-label="Дальше" hidden>›</button>
+      </div>
+      <h3 class="sub3">Скриншоты</h3>
+      <div class="car" id="shots" data-car>
+        <div class="car-track" tabindex="0" role="region" aria-label="Скриншоты">
+          <figure><a class="zoom" href="#shot-forge" aria-label="Увеличить: Кузница"><img src="img/shots/forge.webp" width="360" height="741" alt="Кузница: горн, наковальня, сундук с изделиями"></a><figcaption>Кузница</figcaption></figure>
+          <figure><a class="zoom" href="#shot-strike" aria-label="Увеличить: Ковка по чертежу"><img src="img/shots/strike.webp" width="360" height="741" alt="Ковка клинка: пунктир чертежа, шкала жара, два молота"></a><figcaption>Ковка по чертежу</figcaption></figure>
+          <figure><a class="zoom" href="#shot-temper" aria-label="Увеличить: Отпуск по цветам"><img src="img/shots/temper.webp" width="360" height="741" loading="lazy" alt="Отпуск клинка: цвета побежалости от соломенного до синего"></a><figcaption>Отпуск по цветам</figcaption></figure>
+          <figure><a class="zoom" href="#shot-sharpen" aria-label="Увеличить: Заточка на круге"><img src="img/shots/sharpen.webp" width="360" height="741" loading="lazy" alt="Заточка на мокром круге, веер искр"></a><figcaption>Заточка на круге</figcaption></figure>
+          <figure><a class="zoom" href="#shot-sword3d" aria-label="Увеличить: Меч в 3D"><img src="img/shots/sword3d.webp" width="360" height="741" loading="lazy" alt="Готовый меч в 3D-осмотре"></a><figcaption>Меч в 3D</figcaption></figure>
+          <figure><a class="zoom" href="#shot-dome" aria-label="Увеличить: Выколотка кирасы"><img src="img/shots/dome.webp" width="360" height="741" loading="lazy" alt="Выколотка купола кирасы: глубина показана светом"></a><figcaption>Выколотка кирасы</figcaption></figure>
+          <figure><a class="zoom" href="#shot-cuirass3d" aria-label="Увеличить: Кираса в 3D"><img src="img/shots/cuirass3d.webp" width="360" height="741" loading="lazy" alt="Кираса в 3D-осмотре"></a><figcaption>Кираса в 3D</figcaption></figure>
+          <figure><a class="zoom" href="#shot-leather_cut" aria-label="Увеличить: Раскрой шкуры"><img src="img/shots/leather_cut.webp" width="360" height="741" loading="lazy" alt="Раскрой кожаной детали ножом по пунктиру на шкуре с изъянами"></a><figcaption>Раскрой шкуры</figcaption></figure>
+          <figure><a class="zoom" href="#shot-leather_stitch" aria-label="Увеличить: Седельный шов"><img src="img/shots/leather_stitch.webp" width="360" height="741" loading="lazy" alt="Седельный шов живой нитью по пробитым отверстиям"></a><figcaption>Седельный шов</figcaption></figure>
+          <figure><a class="zoom" href="#shot-leather_assembly" aria-label="Увеличить: Сборка ботинка"><img src="img/shots/leather_assembly.webp" width="360" height="741" loading="lazy" alt="Сборка ботинка на колодке: детали встают на место"></a><figcaption>Сборка ботинка</figcaption></figure>
+          <figure><a class="zoom" href="#shot-shop" aria-label="Увеличить: Лавка"><img src="img/shots/shop.webp" width="360" height="741" loading="lazy" alt="Лавка оружейника: детали меча с ценами"></a><figcaption>Лавка</figcaption></figure>
+          <figure><a class="zoom" href="#shot-village" aria-label="Увеличить: Деревня вечером"><img src="img/shots/village.webp" width="360" height="741" loading="lazy" alt="Площадь деревни мастеров вечером"></a><figcaption>Деревня вечером</figcaption></figure>
+          <figure><a class="zoom" href="#shot-mine" aria-label="Увеличить: Шахта"><img src="img/shots/mine.webp" width="360" height="741" loading="lazy" alt="Шахта в разрезе: фонарь, лестницы, жилы руды"></a><figcaption>Шахта</figcaption></figure>
+          <figure><a class="zoom" href="#shot-arena" aria-label="Увеличить: Бой теней"><img src="img/shots/arena.webp" width="360" height="741" loading="lazy" alt="Бой теней на арене: силуэты бойцов в кожаных штанах с накладками"></a><figcaption>Бой теней</figcaption></figure>
+          <figure><a class="zoom" href="#shot-journal" aria-label="Увеличить: Журнал мастера"><img src="img/shots/journal.webp" width="360" height="741" loading="lazy" alt="Журнал мастера: запись о металле"></a><figcaption>Журнал мастера</figcaption></figure>
+        </div>
+        <button class="car-btn car-prev" type="button" aria-label="Назад" hidden>‹</button>
+        <button class="car-btn car-next" type="button" aria-label="Дальше" hidden>›</button>
       </div>
       <div class="lb" role="dialog" aria-label="Скриншоты">
         <div class="lb-strip">
-          <figure class="slide" id="shot-forge" aria-label="Кузница (1 из 8)">
+          <figure class="slide" id="shot-forge" aria-label="Кузница (1 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/forge.jpg" width="1080" height="1920" loading="lazy" alt="Кузница третьего уровня: горн, наковальня, сундук с изделиями">
-            <figcaption>Кузница · 1/8</figcaption>
+            <img src="img/shots/forge_full.webp" width="720" height="1481" loading="lazy" alt="Кузница: горн, наковальня, сундук с изделиями">
+            <figcaption>Кузница · 1/15</figcaption>
+            <a class="lb-next" href="#shot-strike" aria-label="Следующий">›</a>
+          </figure>
+          <figure class="slide" id="shot-strike" aria-label="Ковка по чертежу (2 из 15)">
+            <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
+            <img src="img/shots/strike_full.webp" width="720" height="1481" loading="lazy" alt="Ковка клинка: пунктир чертежа, шкала жара, два молота">
+            <figcaption>Ковка по чертежу · 2/15</figcaption>
+            <a class="lb-prev" href="#shot-forge" aria-label="Предыдущий">‹</a>
             <a class="lb-next" href="#shot-temper" aria-label="Следующий">›</a>
           </figure>
-          <figure class="slide" id="shot-temper" aria-label="Отпуск по цветам (2 из 8)">
+          <figure class="slide" id="shot-temper" aria-label="Отпуск по цветам (3 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/temper.jpg" width="1080" height="1920" loading="lazy" alt="Отпуск клинка: цвета побежалости от соломенного до синего">
-            <figcaption>Отпуск по цветам · 2/8</figcaption>
-            <a class="lb-prev" href="#shot-forge" aria-label="Предыдущий">‹</a>
+            <img src="img/shots/temper_full.webp" width="720" height="1481" loading="lazy" alt="Отпуск клинка: цвета побежалости от соломенного до синего">
+            <figcaption>Отпуск по цветам · 3/15</figcaption>
+            <a class="lb-prev" href="#shot-strike" aria-label="Предыдущий">‹</a>
             <a class="lb-next" href="#shot-sharpen" aria-label="Следующий">›</a>
           </figure>
-          <figure class="slide" id="shot-sharpen" aria-label="Заточка на круге (3 из 8)">
+          <figure class="slide" id="shot-sharpen" aria-label="Заточка на круге (4 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/sharpen.jpg" width="1080" height="1920" loading="lazy" alt="Заточка на мокром круге, веер искр">
-            <figcaption>Заточка на круге · 3/8</figcaption>
+            <img src="img/shots/sharpen_full.webp" width="720" height="1481" loading="lazy" alt="Заточка на мокром круге, веер искр">
+            <figcaption>Заточка на круге · 4/15</figcaption>
             <a class="lb-prev" href="#shot-temper" aria-label="Предыдущий">‹</a>
             <a class="lb-next" href="#shot-sword3d" aria-label="Следующий">›</a>
           </figure>
-          <figure class="slide" id="shot-sword3d" aria-label="Меч в 3D (4 из 8)">
+          <figure class="slide" id="shot-sword3d" aria-label="Меч в 3D (5 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/sword3d.jpg" width="1080" height="1920" loading="lazy" alt="Готовый меч в 3D-осмотре">
-            <figcaption>Меч в 3D · 4/8</figcaption>
+            <img src="img/shots/sword3d_full.webp" width="720" height="1481" loading="lazy" alt="Готовый меч в 3D-осмотре">
+            <figcaption>Меч в 3D · 5/15</figcaption>
             <a class="lb-prev" href="#shot-sharpen" aria-label="Предыдущий">‹</a>
+            <a class="lb-next" href="#shot-dome" aria-label="Следующий">›</a>
+          </figure>
+          <figure class="slide" id="shot-dome" aria-label="Выколотка кирасы (6 из 15)">
+            <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
+            <img src="img/shots/dome_full.webp" width="720" height="1481" loading="lazy" alt="Выколотка купола кирасы: глубина показана светом">
+            <figcaption>Выколотка кирасы · 6/15</figcaption>
+            <a class="lb-prev" href="#shot-sword3d" aria-label="Предыдущий">‹</a>
             <a class="lb-next" href="#shot-cuirass3d" aria-label="Следующий">›</a>
           </figure>
-          <figure class="slide" id="shot-cuirass3d" aria-label="Кираса в 3D (5 из 8)">
+          <figure class="slide" id="shot-cuirass3d" aria-label="Кираса в 3D (7 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/cuirass3d.jpg" width="1080" height="1920" loading="lazy" alt="Кираса в 3D-осмотре">
-            <figcaption>Кираса в 3D · 5/8</figcaption>
-            <a class="lb-prev" href="#shot-sword3d" aria-label="Предыдущий">‹</a>
+            <img src="img/shots/cuirass3d_full.webp" width="720" height="1481" loading="lazy" alt="Кираса в 3D-осмотре">
+            <figcaption>Кираса в 3D · 7/15</figcaption>
+            <a class="lb-prev" href="#shot-dome" aria-label="Предыдущий">‹</a>
+            <a class="lb-next" href="#shot-leather_cut" aria-label="Следующий">›</a>
+          </figure>
+          <figure class="slide" id="shot-leather_cut" aria-label="Раскрой шкуры (8 из 15)">
+            <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
+            <img src="img/shots/leather_cut_full.webp" width="720" height="1481" loading="lazy" alt="Раскрой кожаной детали ножом по пунктиру на шкуре с изъянами">
+            <figcaption>Раскрой шкуры · 8/15</figcaption>
+            <a class="lb-prev" href="#shot-cuirass3d" aria-label="Предыдущий">‹</a>
+            <a class="lb-next" href="#shot-leather_stitch" aria-label="Следующий">›</a>
+          </figure>
+          <figure class="slide" id="shot-leather_stitch" aria-label="Седельный шов (9 из 15)">
+            <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
+            <img src="img/shots/leather_stitch_full.webp" width="720" height="1481" loading="lazy" alt="Седельный шов живой нитью по пробитым отверстиям">
+            <figcaption>Седельный шов · 9/15</figcaption>
+            <a class="lb-prev" href="#shot-leather_cut" aria-label="Предыдущий">‹</a>
+            <a class="lb-next" href="#shot-leather_assembly" aria-label="Следующий">›</a>
+          </figure>
+          <figure class="slide" id="shot-leather_assembly" aria-label="Сборка ботинка (10 из 15)">
+            <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
+            <img src="img/shots/leather_assembly_full.webp" width="720" height="1481" loading="lazy" alt="Сборка ботинка на колодке: детали встают на место">
+            <figcaption>Сборка ботинка · 10/15</figcaption>
+            <a class="lb-prev" href="#shot-leather_stitch" aria-label="Предыдущий">‹</a>
             <a class="lb-next" href="#shot-shop" aria-label="Следующий">›</a>
           </figure>
-          <figure class="slide" id="shot-shop" aria-label="Лавка (6 из 8)">
+          <figure class="slide" id="shot-shop" aria-label="Лавка (11 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/shop.jpg" width="1080" height="1920" loading="lazy" alt="Лавка оружейника: детали меча с ценами">
-            <figcaption>Лавка · 6/8</figcaption>
-            <a class="lb-prev" href="#shot-cuirass3d" aria-label="Предыдущий">‹</a>
+            <img src="img/shots/shop_full.webp" width="720" height="1481" loading="lazy" alt="Лавка оружейника: детали меча с ценами">
+            <figcaption>Лавка · 11/15</figcaption>
+            <a class="lb-prev" href="#shot-leather_assembly" aria-label="Предыдущий">‹</a>
             <a class="lb-next" href="#shot-village" aria-label="Следующий">›</a>
           </figure>
-          <figure class="slide" id="shot-village" aria-label="Деревня вечером (7 из 8)">
+          <figure class="slide" id="shot-village" aria-label="Деревня вечером (12 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/village.jpg" width="1080" height="1920" loading="lazy" alt="Площадь деревни мастеров вечером">
-            <figcaption>Деревня вечером · 7/8</figcaption>
+            <img src="img/shots/village_full.webp" width="720" height="1481" loading="lazy" alt="Площадь деревни мастеров вечером">
+            <figcaption>Деревня вечером · 12/15</figcaption>
             <a class="lb-prev" href="#shot-shop" aria-label="Предыдущий">‹</a>
+            <a class="lb-next" href="#shot-mine" aria-label="Следующий">›</a>
+          </figure>
+          <figure class="slide" id="shot-mine" aria-label="Шахта (13 из 15)">
+            <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
+            <img src="img/shots/mine_full.webp" width="720" height="1481" loading="lazy" alt="Шахта в разрезе: фонарь, лестницы, жилы руды">
+            <figcaption>Шахта · 13/15</figcaption>
+            <a class="lb-prev" href="#shot-village" aria-label="Предыдущий">‹</a>
             <a class="lb-next" href="#shot-arena" aria-label="Следующий">›</a>
           </figure>
-          <figure class="slide" id="shot-arena" aria-label="Бой теней (8 из 8)">
+          <figure class="slide" id="shot-arena" aria-label="Бой теней (14 из 15)">
             <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
-            <img src="img/full/arena.jpg" width="1080" height="1920" loading="lazy" alt="Бой теней на арене: два силуэта за ширмой">
-            <figcaption>Бой теней · 8/8</figcaption>
-            <a class="lb-prev" href="#shot-village" aria-label="Предыдущий">‹</a>
+            <img src="img/shots/arena_full.webp" width="720" height="1481" loading="lazy" alt="Бой теней на арене: силуэты бойцов в кожаных штанах с накладками">
+            <figcaption>Бой теней · 14/15</figcaption>
+            <a class="lb-prev" href="#shot-mine" aria-label="Предыдущий">‹</a>
+            <a class="lb-next" href="#shot-journal" aria-label="Следующий">›</a>
+          </figure>
+          <figure class="slide" id="shot-journal" aria-label="Журнал мастера (15 из 15)">
+            <a class="lb-bg" href="#shots" aria-label="Закрыть" tabindex="-1"></a>
+            <img src="img/shots/journal_full.webp" width="720" height="1481" loading="lazy" alt="Журнал мастера: запись о металле">
+            <figcaption>Журнал мастера · 15/15</figcaption>
+            <a class="lb-prev" href="#shot-arena" aria-label="Предыдущий">‹</a>
           </figure>
         </div>
         <a class="lb-x" href="#shots" aria-label="Закрыть">×</a>
@@ -131,6 +206,7 @@
         <li><b><img class="ficon" src="img/icons/parts.png" width="48" height="48" alt="">Меч из деталей</b>Гарда, рукоять, навершие и баланс. Двух одинаковых клинков нет: форма, побежалость и клеймо — от твоей ковки.</li>
         <li><b><img class="ficon" src="img/icons/inspect3d.png" width="48" height="48" alt="">Осмотр в 3D</b>Готовый меч и кирасу можно покрутить в руках: видны цвета отпуска, зазубрины и вмятины после боёв.</li>
         <li><b><img class="ficon" src="img/icons/armor.png" width="48" height="48" alt="">Бронная мастерская</b>Кираса выколачивается куполом на пне и собирается на заклёпках и ремнях.</li>
+        <li><b><img class="ficon" src="img/icons/leather.png" width="48" height="48" alt="">Кожевенная мастерская</b>Раскрой ножом по шкуре с изъянами, пробивка гребёнкой, седельный шов живой нитью, торцы: смочить, навощить, отполировать. Ботинки, перчатки, ремень и штаны; три сорта шкур.</li>
         <li><b><img class="ficon" src="img/icons/shop.png" width="48" height="48" alt="">Лавка</b>Покупай гарды, рукояти и навершия для сборки, продавай лишнюю руду. За честь арены — клейма и инструменты.</li>
         <li><b><img class="ficon" src="img/icons/village.png" width="48" height="48" alt="">Деревня и заказы</b>Жители приносят заказы с условиями. С ними можно подружиться — от незнакомца до друга кузницы.</li>
         <li><b><img class="ficon" src="img/icons/mine.png" width="48" height="48" alt="">Шахта по ярусам</b>Фонарь, масло, рюкзак. Чем глубже, тем богаче руда и крупнее звери — медоед и ребристый тритон.
@@ -140,7 +216,7 @@
         <li><b><img class="ficon" src="img/icons/workshop.png" width="48" height="48" alt="">Мастерская</b>Горн, наковальня и верстак улучшаются своей рудой и монетами. Испытания гильдии и стена лучших работ.</li>
       </ul>
       <h3>Дальше</h3>
-      <p class="muted">Игра в разработке. Впереди другие виды снаряжения — топоры, булавы, шлемы, — кожевенная мастерская,
+      <p class="muted">Игра в разработке. Впереди другие виды снаряжения — топоры, булавы, шлемы, — кожаные заказы, кожа в бою,
         лес и побережье с новыми зверями.</p>
     </div>
   </section>
@@ -202,10 +278,42 @@
 </footer>
 
 <script>
-/* Окно скриншотов (работает и без скрипта: ссылки-якоря и свайп по ленте). Скрипт лишь добавляет клавиши — Esc закрывает,
-   стрелки листают — и листает/закрывает без новых записей в истории: «назад» после просмотра уводит со страницы-окна,
-   а не перебирает кадры. Без сети и счётчиков. */
+/* Карусели (лента с прилипанием работает и без скрипта — свайпом или колесом; скрипт добавляет кнопки, пауза ролика вне кадра,
+   один ролик за раз) и окно скриншотов (ссылки-якоря и свайп по ленте; скрипт лишь добавляет Esc и стрелки и листает без
+   новых записей в истории). Без сети и счётчиков. */
 (function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var vids = [].slice.call(document.querySelectorAll('.car video'));
+  [].forEach.call(document.querySelectorAll('[data-car]'), function (car) {
+    var track = car.querySelector('.car-track'), prev = car.querySelector('.car-prev'), next = car.querySelector('.car-next'), tick = 0;
+    function card() { var f = track.querySelector('figure'); return f ? f.getBoundingClientRect().width + 12 : track.clientWidth * 0.8; }
+    function upd() {
+      tick = 0;
+      var max = track.scrollWidth - track.clientWidth;
+      prev.disabled = track.scrollLeft < 4;
+      next.disabled = track.scrollLeft > max - 4;
+      prev.hidden = next.hidden = max < 8;
+    }
+    function go(dir) {
+      var per = Math.max(1, Math.floor(track.clientWidth / card()));
+      track.scrollBy({ left: dir * per * card(), behavior: reduce ? 'auto' : 'smooth' });
+    }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('scroll', function () { if (!tick) tick = requestAnimationFrame(upd); }, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  });
+  vids.forEach(function (v) {
+    v.addEventListener('play', function () { vids.forEach(function (o) { if (o !== v) o.pause(); }); });
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (!e.isIntersecting && !e.target.paused) e.target.pause(); });
+    }, { threshold: 0.3 });
+    vids.forEach(function (v) { io.observe(v); });
+  }
+
   var lb = document.querySelector('.lb');
   if (!lb) return;
   var strip = lb.querySelector('.lb-strip');

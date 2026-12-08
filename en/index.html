@@ -50,72 +50,147 @@
   <section id="screens">
     <div class="wrap">
       <h2>What it looks like</h2>
+      <h3 class="sub3" id="clips">The game in motion</h3>
+      <p class="muted">Six short clips straight from the game: tap to play with sound. The interface in the clips is Russian.</p>
+      <div class="car vid" data-car>
+        <div class="car-track" tabindex="0" role="region" aria-label="Gameplay clips">
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="../video/clips/sword.webp" aria-label="Forging a sword"><source src="../video/clips/sword.mp4" type="video/mp4"></video><figcaption><b>Forging a sword</b>Bellows, strikes to the blueprint, quench, temper colors, grinding.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="../video/clips/cuirass.webp" aria-label="Forging a cuirass"><source src="../video/clips/cuirass.mp4" type="video/mp4"></video><figcaption><b>Forging a cuirass</b>Dishing a dome on the stump: depth shown by light, two hammers.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="../video/clips/boots.webp" aria-label="Leather: boots"><source src="../video/clips/boots.mp4" type="video/mp4"></video><figcaption><b>Leather: boots</b>Cutting the hide, punching, saddle stitch, assembly on the last.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="../video/clips/belt.webp" aria-label="Leather: a belt"><source src="../video/clips/belt.mp4" type="video/mp4"></video><figcaption><b>Leather: a belt</b>Cutting, stitching, edges and a buckle. A belt adds backpack room.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="../video/clips/mine.webp" aria-label="The mine"><source src="../video/clips/mine.mp4" type="video/mp4"></video><figcaption><b>The mine</b>Lantern, oil and guardian beasts: fights end in surrender.</figcaption></figure>
+          <figure><video controls loop preload="none" playsinline width="360" height="640" poster="../video/clips/arena.webp" aria-label="Shadow duel"><source src="../video/clips/arena.mp4" type="video/mp4"></video><figcaption><b>Shadow duel</b>Silhouettes behind a screen, only the steel shines. Leather trousers with pads.</figcaption></figure>
+        </div>
+        <button class="car-btn car-prev" type="button" aria-label="Previous" hidden>‹</button>
+        <button class="car-btn car-next" type="button" aria-label="Next" hidden>›</button>
+      </div>
+      <h3 class="sub3">Screenshots</h3>
       <p class="muted">Screenshots are from the Russian version; the game is fully available in English.</p>
-      <div class="shots" id="shots">
-        <figure><a class="zoom" href="#shot-forge" aria-label="Enlarge: The forge"><img src="../img/forge.jpg" width="540" height="960" alt="A level 3 forge: hearth, anvil and a chest of finished work"></a><figcaption>The forge</figcaption></figure>
-        <figure><a class="zoom" href="#shot-temper" aria-label="Enlarge: Tempering by color"><img src="../img/temper.jpg" width="540" height="960" loading="lazy" alt="Tempering a blade: oxide colors from straw to blue"></a><figcaption>Tempering by color</figcaption></figure>
-        <figure><a class="zoom" href="#shot-sharpen" aria-label="Enlarge: Grinding wheel"><img src="../img/sharpen.jpg" width="540" height="960" loading="lazy" alt="Grinding on a wet wheel with a fan of sparks"></a><figcaption>Grinding wheel</figcaption></figure>
-        <figure><a class="zoom" href="#shot-sword3d" aria-label="Enlarge: Sword in 3D"><img src="../img/sword3d.jpg" width="540" height="960" loading="lazy" alt="A finished sword in 3D inspection"></a><figcaption>Sword in 3D</figcaption></figure>
-        <figure><a class="zoom" href="#shot-cuirass3d" aria-label="Enlarge: Breastplate in 3D"><img src="../img/cuirass3d.jpg" width="540" height="960" loading="lazy" alt="A breastplate in 3D inspection"></a><figcaption>Breastplate in 3D</figcaption></figure>
-        <figure><a class="zoom" href="#shot-shop" aria-label="Enlarge: The shop"><img src="../img/shop.jpg" width="540" height="960" loading="lazy" alt="The weaponsmith's shop: sword parts with prices"></a><figcaption>The shop</figcaption></figure>
-        <figure><a class="zoom" href="#shot-village" aria-label="Enlarge: Village at dusk"><img src="../img/village.jpg" width="540" height="960" loading="lazy" alt="The village square in the evening"></a><figcaption>Village at dusk</figcaption></figure>
-        <figure><a class="zoom" href="#shot-arena" aria-label="Enlarge: Shadow duel"><img src="../img/arena.jpg" width="540" height="960" loading="lazy" alt="Shadow duel in the arena: two silhouettes behind a screen"></a><figcaption>Shadow duel</figcaption></figure>
+      <div class="car" id="shots" data-car>
+        <div class="car-track" tabindex="0" role="region" aria-label="Screenshots">
+          <figure><a class="zoom" href="#shot-forge" aria-label="Enlarge: The forge"><img src="../img/shots/forge.webp" width="360" height="741" alt="The forge: hearth, anvil and a chest of finished work"></a><figcaption>The forge</figcaption></figure>
+          <figure><a class="zoom" href="#shot-strike" aria-label="Enlarge: Forging to the blueprint"><img src="../img/shots/strike.webp" width="360" height="741" alt="Forging a blade: the blueprint outline, heat gauge, two hammers"></a><figcaption>Forging to the blueprint</figcaption></figure>
+          <figure><a class="zoom" href="#shot-temper" aria-label="Enlarge: Tempering by color"><img src="../img/shots/temper.webp" width="360" height="741" loading="lazy" alt="Tempering a blade: oxide colors from straw to blue"></a><figcaption>Tempering by color</figcaption></figure>
+          <figure><a class="zoom" href="#shot-sharpen" aria-label="Enlarge: Grinding wheel"><img src="../img/shots/sharpen.webp" width="360" height="741" loading="lazy" alt="Grinding on a wet wheel with a fan of sparks"></a><figcaption>Grinding wheel</figcaption></figure>
+          <figure><a class="zoom" href="#shot-sword3d" aria-label="Enlarge: Sword in 3D"><img src="../img/shots/sword3d.webp" width="360" height="741" loading="lazy" alt="A finished sword in 3D inspection"></a><figcaption>Sword in 3D</figcaption></figure>
+          <figure><a class="zoom" href="#shot-dome" aria-label="Enlarge: Dishing a cuirass"><img src="../img/shots/dome.webp" width="360" height="741" loading="lazy" alt="Dishing a cuirass dome: depth shown by light"></a><figcaption>Dishing a cuirass</figcaption></figure>
+          <figure><a class="zoom" href="#shot-cuirass3d" aria-label="Enlarge: Cuirass in 3D"><img src="../img/shots/cuirass3d.webp" width="360" height="741" loading="lazy" alt="A cuirass in 3D inspection"></a><figcaption>Cuirass in 3D</figcaption></figure>
+          <figure><a class="zoom" href="#shot-leather_cut" aria-label="Enlarge: Cutting the hide"><img src="../img/shots/leather_cut.webp" width="360" height="741" loading="lazy" alt="Cutting a leather part along the dotted line on a hide with flaws"></a><figcaption>Cutting the hide</figcaption></figure>
+          <figure><a class="zoom" href="#shot-leather_stitch" aria-label="Enlarge: Saddle stitch"><img src="../img/shots/leather_stitch.webp" width="360" height="741" loading="lazy" alt="Saddle stitch with a live thread through punched holes"></a><figcaption>Saddle stitch</figcaption></figure>
+          <figure><a class="zoom" href="#shot-leather_assembly" aria-label="Enlarge: Assembling a boot"><img src="../img/shots/leather_assembly.webp" width="360" height="741" loading="lazy" alt="Assembling a boot on the last: parts snap into place"></a><figcaption>Assembling a boot</figcaption></figure>
+          <figure><a class="zoom" href="#shot-shop" aria-label="Enlarge: The shop"><img src="../img/shots/shop.webp" width="360" height="741" loading="lazy" alt="The weaponsmith's shop: sword parts with prices"></a><figcaption>The shop</figcaption></figure>
+          <figure><a class="zoom" href="#shot-village" aria-label="Enlarge: The village at dusk"><img src="../img/shots/village.webp" width="360" height="741" loading="lazy" alt="The square of the master smiths' village at dusk"></a><figcaption>The village at dusk</figcaption></figure>
+          <figure><a class="zoom" href="#shot-mine" aria-label="Enlarge: The mine"><img src="../img/shots/mine.webp" width="360" height="741" loading="lazy" alt="The mine in cross-section: lantern, ladders, ore veins"></a><figcaption>The mine</figcaption></figure>
+          <figure><a class="zoom" href="#shot-arena" aria-label="Enlarge: Shadow duel"><img src="../img/shots/arena.webp" width="360" height="741" loading="lazy" alt="Shadow duel on the arena: fighters in leather trousers with pads"></a><figcaption>Shadow duel</figcaption></figure>
+          <figure><a class="zoom" href="#shot-journal" aria-label="Enlarge: Master's journal"><img src="../img/shots/journal.webp" width="360" height="741" loading="lazy" alt="The master's journal: an entry about metal"></a><figcaption>Master's journal</figcaption></figure>
+        </div>
+        <button class="car-btn car-prev" type="button" aria-label="Previous" hidden>‹</button>
+        <button class="car-btn car-next" type="button" aria-label="Next" hidden>›</button>
       </div>
       <div class="lb" role="dialog" aria-label="Screenshots">
         <div class="lb-strip">
-          <figure class="slide" id="shot-forge" aria-label="The forge (1 of 8)">
+          <figure class="slide" id="shot-forge" aria-label="The forge (1 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/forge.jpg" width="1080" height="1920" loading="lazy" alt="A level 3 forge: hearth, anvil and a chest of finished work">
-            <figcaption>The forge · 1/8</figcaption>
+            <img src="../img/shots/forge_full.webp" width="720" height="1481" loading="lazy" alt="The forge: hearth, anvil and a chest of finished work">
+            <figcaption>The forge · 1/15</figcaption>
+            <a class="lb-next" href="#shot-strike" aria-label="Next">›</a>
+          </figure>
+          <figure class="slide" id="shot-strike" aria-label="Forging to the blueprint (2 of 15)">
+            <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
+            <img src="../img/shots/strike_full.webp" width="720" height="1481" loading="lazy" alt="Forging a blade: the blueprint outline, heat gauge, two hammers">
+            <figcaption>Forging to the blueprint · 2/15</figcaption>
+            <a class="lb-prev" href="#shot-forge" aria-label="Previous">‹</a>
             <a class="lb-next" href="#shot-temper" aria-label="Next">›</a>
           </figure>
-          <figure class="slide" id="shot-temper" aria-label="Tempering by color (2 of 8)">
+          <figure class="slide" id="shot-temper" aria-label="Tempering by color (3 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/temper.jpg" width="1080" height="1920" loading="lazy" alt="Tempering a blade: oxide colors from straw to blue">
-            <figcaption>Tempering by color · 2/8</figcaption>
-            <a class="lb-prev" href="#shot-forge" aria-label="Previous">‹</a>
+            <img src="../img/shots/temper_full.webp" width="720" height="1481" loading="lazy" alt="Tempering a blade: oxide colors from straw to blue">
+            <figcaption>Tempering by color · 3/15</figcaption>
+            <a class="lb-prev" href="#shot-strike" aria-label="Previous">‹</a>
             <a class="lb-next" href="#shot-sharpen" aria-label="Next">›</a>
           </figure>
-          <figure class="slide" id="shot-sharpen" aria-label="Grinding wheel (3 of 8)">
+          <figure class="slide" id="shot-sharpen" aria-label="Grinding wheel (4 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/sharpen.jpg" width="1080" height="1920" loading="lazy" alt="Grinding on a wet wheel with a fan of sparks">
-            <figcaption>Grinding wheel · 3/8</figcaption>
+            <img src="../img/shots/sharpen_full.webp" width="720" height="1481" loading="lazy" alt="Grinding on a wet wheel with a fan of sparks">
+            <figcaption>Grinding wheel · 4/15</figcaption>
             <a class="lb-prev" href="#shot-temper" aria-label="Previous">‹</a>
             <a class="lb-next" href="#shot-sword3d" aria-label="Next">›</a>
           </figure>
-          <figure class="slide" id="shot-sword3d" aria-label="Sword in 3D (4 of 8)">
+          <figure class="slide" id="shot-sword3d" aria-label="Sword in 3D (5 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/sword3d.jpg" width="1080" height="1920" loading="lazy" alt="A finished sword in 3D inspection">
-            <figcaption>Sword in 3D · 4/8</figcaption>
+            <img src="../img/shots/sword3d_full.webp" width="720" height="1481" loading="lazy" alt="A finished sword in 3D inspection">
+            <figcaption>Sword in 3D · 5/15</figcaption>
             <a class="lb-prev" href="#shot-sharpen" aria-label="Previous">‹</a>
+            <a class="lb-next" href="#shot-dome" aria-label="Next">›</a>
+          </figure>
+          <figure class="slide" id="shot-dome" aria-label="Dishing a cuirass (6 of 15)">
+            <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
+            <img src="../img/shots/dome_full.webp" width="720" height="1481" loading="lazy" alt="Dishing a cuirass dome: depth shown by light">
+            <figcaption>Dishing a cuirass · 6/15</figcaption>
+            <a class="lb-prev" href="#shot-sword3d" aria-label="Previous">‹</a>
             <a class="lb-next" href="#shot-cuirass3d" aria-label="Next">›</a>
           </figure>
-          <figure class="slide" id="shot-cuirass3d" aria-label="Breastplate in 3D (5 of 8)">
+          <figure class="slide" id="shot-cuirass3d" aria-label="Cuirass in 3D (7 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/cuirass3d.jpg" width="1080" height="1920" loading="lazy" alt="A breastplate in 3D inspection">
-            <figcaption>Breastplate in 3D · 5/8</figcaption>
-            <a class="lb-prev" href="#shot-sword3d" aria-label="Previous">‹</a>
+            <img src="../img/shots/cuirass3d_full.webp" width="720" height="1481" loading="lazy" alt="A cuirass in 3D inspection">
+            <figcaption>Cuirass in 3D · 7/15</figcaption>
+            <a class="lb-prev" href="#shot-dome" aria-label="Previous">‹</a>
+            <a class="lb-next" href="#shot-leather_cut" aria-label="Next">›</a>
+          </figure>
+          <figure class="slide" id="shot-leather_cut" aria-label="Cutting the hide (8 of 15)">
+            <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
+            <img src="../img/shots/leather_cut_full.webp" width="720" height="1481" loading="lazy" alt="Cutting a leather part along the dotted line on a hide with flaws">
+            <figcaption>Cutting the hide · 8/15</figcaption>
+            <a class="lb-prev" href="#shot-cuirass3d" aria-label="Previous">‹</a>
+            <a class="lb-next" href="#shot-leather_stitch" aria-label="Next">›</a>
+          </figure>
+          <figure class="slide" id="shot-leather_stitch" aria-label="Saddle stitch (9 of 15)">
+            <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
+            <img src="../img/shots/leather_stitch_full.webp" width="720" height="1481" loading="lazy" alt="Saddle stitch with a live thread through punched holes">
+            <figcaption>Saddle stitch · 9/15</figcaption>
+            <a class="lb-prev" href="#shot-leather_cut" aria-label="Previous">‹</a>
+            <a class="lb-next" href="#shot-leather_assembly" aria-label="Next">›</a>
+          </figure>
+          <figure class="slide" id="shot-leather_assembly" aria-label="Assembling a boot (10 of 15)">
+            <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
+            <img src="../img/shots/leather_assembly_full.webp" width="720" height="1481" loading="lazy" alt="Assembling a boot on the last: parts snap into place">
+            <figcaption>Assembling a boot · 10/15</figcaption>
+            <a class="lb-prev" href="#shot-leather_stitch" aria-label="Previous">‹</a>
             <a class="lb-next" href="#shot-shop" aria-label="Next">›</a>
           </figure>
-          <figure class="slide" id="shot-shop" aria-label="The shop (6 of 8)">
+          <figure class="slide" id="shot-shop" aria-label="The shop (11 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/shop.jpg" width="1080" height="1920" loading="lazy" alt="The weaponsmith's shop: sword parts with prices">
-            <figcaption>The shop · 6/8</figcaption>
-            <a class="lb-prev" href="#shot-cuirass3d" aria-label="Previous">‹</a>
+            <img src="../img/shots/shop_full.webp" width="720" height="1481" loading="lazy" alt="The weaponsmith's shop: sword parts with prices">
+            <figcaption>The shop · 11/15</figcaption>
+            <a class="lb-prev" href="#shot-leather_assembly" aria-label="Previous">‹</a>
             <a class="lb-next" href="#shot-village" aria-label="Next">›</a>
           </figure>
-          <figure class="slide" id="shot-village" aria-label="Village at dusk (7 of 8)">
+          <figure class="slide" id="shot-village" aria-label="The village at dusk (12 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/village.jpg" width="1080" height="1920" loading="lazy" alt="The village square in the evening">
-            <figcaption>Village at dusk · 7/8</figcaption>
+            <img src="../img/shots/village_full.webp" width="720" height="1481" loading="lazy" alt="The square of the master smiths' village at dusk">
+            <figcaption>The village at dusk · 12/15</figcaption>
             <a class="lb-prev" href="#shot-shop" aria-label="Previous">‹</a>
+            <a class="lb-next" href="#shot-mine" aria-label="Next">›</a>
+          </figure>
+          <figure class="slide" id="shot-mine" aria-label="The mine (13 of 15)">
+            <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
+            <img src="../img/shots/mine_full.webp" width="720" height="1481" loading="lazy" alt="The mine in cross-section: lantern, ladders, ore veins">
+            <figcaption>The mine · 13/15</figcaption>
+            <a class="lb-prev" href="#shot-village" aria-label="Previous">‹</a>
             <a class="lb-next" href="#shot-arena" aria-label="Next">›</a>
           </figure>
-          <figure class="slide" id="shot-arena" aria-label="Shadow duel (8 of 8)">
+          <figure class="slide" id="shot-arena" aria-label="Shadow duel (14 of 15)">
             <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
-            <img src="../img/full/arena.jpg" width="1080" height="1920" loading="lazy" alt="Shadow duel in the arena: two silhouettes behind a screen">
-            <figcaption>Shadow duel · 8/8</figcaption>
-            <a class="lb-prev" href="#shot-village" aria-label="Previous">‹</a>
+            <img src="../img/shots/arena_full.webp" width="720" height="1481" loading="lazy" alt="Shadow duel on the arena: fighters in leather trousers with pads">
+            <figcaption>Shadow duel · 14/15</figcaption>
+            <a class="lb-prev" href="#shot-mine" aria-label="Previous">‹</a>
+            <a class="lb-next" href="#shot-journal" aria-label="Next">›</a>
+          </figure>
+          <figure class="slide" id="shot-journal" aria-label="Master's journal (15 of 15)">
+            <a class="lb-bg" href="#shots" aria-label="Close" tabindex="-1"></a>
+            <img src="../img/shots/journal_full.webp" width="720" height="1481" loading="lazy" alt="The master's journal: an entry about metal">
+            <figcaption>Master's journal · 15/15</figcaption>
+            <a class="lb-prev" href="#shot-arena" aria-label="Previous">‹</a>
           </figure>
         </div>
         <a class="lb-x" href="#shots" aria-label="Close">×</a>
@@ -132,6 +207,7 @@
         <li><b><img class="ficon" src="../img/icons/parts.png" width="48" height="48" alt="">A sword built from parts</b>Guard, grip, pommel and balance. No two blades are alike: shape, temper colors and maker's mark come from your forging.</li>
         <li><b><img class="ficon" src="../img/icons/inspect3d.png" width="48" height="48" alt="">3D inspection</b>Turn your finished sword and breastplate in your hands: temper colors, notches and dents from past fights.</li>
         <li><b><img class="ficon" src="../img/icons/armor.png" width="48" height="48" alt="">Armor workshop</b>Dish a breastplate on a stump and assemble it with rivets and straps.</li>
+        <li><b><img class="ficon" src="../img/icons/leather.png" width="48" height="48" alt="">Leather workshop</b>Cut parts from a hide with real flaws, punch with a comb, saddle-stitch with a live thread, finish the edges: wet, wax, burnish. Boots, gloves, a belt and trousers; three hide grades.</li>
         <li><b><img class="ficon" src="../img/icons/shop.png" width="48" height="48" alt="">The shop</b>Buy guards, grips and pommels for assembly, sell spare ore. Spend arena honor on marks and tools.</li>
         <li><b><img class="ficon" src="../img/icons/village.png" width="48" height="48" alt="">Village orders</b>Villagers bring orders with conditions. Get to know them — from stranger to friend of the forge.</li>
         <li><b><img class="ficon" src="../img/icons/mine.png" width="48" height="48" alt="">A mine in tiers</b>Lantern, oil, backpack. The deeper you go, the richer the ore and the bigger the beasts — a honey badger and a ribbed newt.
@@ -141,7 +217,7 @@
         <li><b><img class="ficon" src="../img/icons/workshop.png" width="48" height="48" alt="">Workshop</b>Upgrade the hearth, anvil and bench with your own ore and coins. Guild trials and a wall of your best work.</li>
       </ul>
       <h3>What's next</h3>
-      <p class="muted">The game is in development. Coming up: more kinds of gear — axes, maces, helmets — a leather workshop,
+      <p class="muted">The game is in development. Coming up: more kinds of gear — axes, maces, helmets — leather orders, leather in fights,
         the forest and the coast with new animals.</p>
     </div>
   </section>
@@ -203,10 +279,42 @@
 </footer>
 
 <script>
-/* Окно скриншотов (работает и без скрипта: ссылки-якоря и свайп по ленте). Скрипт лишь добавляет клавиши — Esc закрывает,
-   стрелки листают — и листает/закрывает без новых записей в истории: «назад» после просмотра уводит со страницы-окна,
-   а не перебирает кадры. Без сети и счётчиков. */
+/* Карусели (лента с прилипанием работает и без скрипта — свайпом или колесом; скрипт добавляет кнопки, пауза ролика вне кадра,
+   один ролик за раз) и окно скриншотов (ссылки-якоря и свайп по ленте; скрипт лишь добавляет Esc и стрелки и листает без
+   новых записей в истории). Без сети и счётчиков. */
 (function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var vids = [].slice.call(document.querySelectorAll('.car video'));
+  [].forEach.call(document.querySelectorAll('[data-car]'), function (car) {
+    var track = car.querySelector('.car-track'), prev = car.querySelector('.car-prev'), next = car.querySelector('.car-next'), tick = 0;
+    function card() { var f = track.querySelector('figure'); return f ? f.getBoundingClientRect().width + 12 : track.clientWidth * 0.8; }
+    function upd() {
+      tick = 0;
+      var max = track.scrollWidth - track.clientWidth;
+      prev.disabled = track.scrollLeft < 4;
+      next.disabled = track.scrollLeft > max - 4;
+      prev.hidden = next.hidden = max < 8;
+    }
+    function go(dir) {
+      var per = Math.max(1, Math.floor(track.clientWidth / card()));
+      track.scrollBy({ left: dir * per * card(), behavior: reduce ? 'auto' : 'smooth' });
+    }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('scroll', function () { if (!tick) tick = requestAnimationFrame(upd); }, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  });
+  vids.forEach(function (v) {
+    v.addEventListener('play', function () { vids.forEach(function (o) { if (o !== v) o.pause(); }); });
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (!e.isIntersecting && !e.target.paused) e.target.pause(); });
+    }, { threshold: 0.3 });
+    vids.forEach(function (v) { io.observe(v); });
+  }
+
   var lb = document.querySelector('.lb');
   if (!lb) return;
   var strip = lb.querySelector('.lb-strip');
